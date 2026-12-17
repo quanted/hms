@@ -26,7 +26,7 @@ namespace Utilities
     public class clsNLDAS_GES_DISC : IDisposable
     {
         // Environment variable names (same names NASA's earthaccess library uses)
-        public const string TokenEnvVar = "EARTHDATA_TOKEN";
+        public const string TokenEnvVar = "EARTHDATA_ACCESS_TOKEN";
         public const string UsernameEnvVar = "EARTHDATA_USERNAME";
         public const string PasswordEnvVar = "EARTHDATA_PASSWORD";
         /// <summary>Optional override for the .netrc location (standard curl/Python convention).</summary>
